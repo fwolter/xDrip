@@ -69,7 +69,7 @@ public class ImportAapsProfile {
                 UserError.Log.wtf(TAG, "Mismatched units mmol vs mgdl between AAPS and xDrip");
             }
             if (Pref.getBooleanDefaultFalse("profile_import_sound")) {
-                BackgroundQueue.post(() -> JoH.playSoundUri(JoH.getResourceURI(R.raw.labbed_musical_chime)));
+                //BackgroundQueue.post(() -> JoH.playSoundUri(JoH.getResourceURI(R.raw.labbed_musical_chime)));
             }
             UserError.Log.e(TAG, "xDrip imported AAPS profile");
         }

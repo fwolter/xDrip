@@ -86,7 +86,7 @@ public class HeadsetStateReceiver extends BroadcastReceiver {
             if (VehicleMode.shouldUseSpeech()) {
                 SpeechUtil.say(" X Drip " + TWICE_DELIMITER, 500);
             } else if (VehicleMode.shouldPlaySound()) {
-                JoH.playResourceAudio(R.raw.labbed_musical_chime);
+                //JoH.playResourceAudio(R.raw.labbed_musical_chime);
             }
         }
     }

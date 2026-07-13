@@ -632,7 +632,7 @@ public class ActivityRecognizedService extends IntentService implements GoogleAp
         builder.setSmallIcon(R.drawable.ic_launcher);
         if (VehicleMode.shouldPlaySound()) {
             setInternalPrefsLong(VEHICLE_MODE_LAST_ALERT, JoH.tsl());
-            builder.setSound(Uri.parse(ContentResolver.SCHEME_ANDROID_RESOURCE + "://" + getPackageName() + "/" + R.raw.labbed_musical_chime));
+            //builder.setSound(Uri.parse(ContentResolver.SCHEME_ANDROID_RESOURCE + "://" + getPackageName() + "/" + R.raw.labbed_musical_chime));
         }
         builder.setContentTitle(getString(R.string.app_name) + " " + "Vehicle mode");
         cancel_vehicle_notification();
